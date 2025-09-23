@@ -1,2 +1,12 @@
- body{ 
-    backgro-color: 
+ody {
+    background-color: blue;
+    color: aliceblue;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+p {
+    color: black;
+    font-size: 16px;
